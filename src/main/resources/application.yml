@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: HN_KS24_CNTT4_IT213_Session06_Bai02
+
+logging:
+  level:
+    com.rikkeipay: INFO
